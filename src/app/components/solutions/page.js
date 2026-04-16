@@ -6,7 +6,7 @@ export default function SolutionsPage() {
       </h1>
 
       <p className="max-w-3xl text-gray-600">
-        Detailed breakdown of your AI models, platforms, and consulting services.
+        Under Construction
       </p>
     </main>
   );

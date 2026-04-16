@@ -6,8 +6,9 @@ export default function AboutPage() {
       </h1>
 
       <p className="max-w-3xl text-gray-600">
-        Pengbo Intelligence Lab is a Hong Kong-based R&D company focused on
-        AI-driven disaster resilience and geospatial intelligence.
+        Under Construction
+        {/* Pengbo Intelligence Lab is a Hong Kong-based R&D company focused on
+        AI-driven disaster resilience and geospatial intelligence. */}
       </p>
     </main>
   );
