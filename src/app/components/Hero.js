@@ -3,7 +3,6 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import WorldMap from "./WorldMap";
-import HKMap from "./HKMap";
 import RiskSpots from "./RiskSpots";
 
 export default function Hero() {
