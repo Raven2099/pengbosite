@@ -20,7 +20,6 @@ export function middleware() {
       <body>
         <div>
           <h1>Service Temporarily Unavailable</h1>
-          <p>This site is temporarily offline for maintenance.</p>
         </div>
       </body>
     </html>
