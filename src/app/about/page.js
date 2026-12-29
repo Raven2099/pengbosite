@@ -23,7 +23,7 @@ export default function AboutPage() {
             </motion.h1>
 
             <p className="text-white/80 text-lg leading-relaxed">
-              Pengbo Intelligence Lab is a Hong Kong based research and technology company focused on climate risk, ESG-related financial analysis, and insurance analytics. We develop models and tools to help organizations understand uncertainty and its implications for business decisions
+              Pengbo Intelligence Lab is a Hong Kong-based R&D company advancing disaster resilience through next-generation AI agents and geospatial intelligence.
             </p>
 
           </div>
